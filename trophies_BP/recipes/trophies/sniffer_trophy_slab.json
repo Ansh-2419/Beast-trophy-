@@ -1,0 +1,15 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:recipe_shapeless": {
+        "description": { "identifier": "utilitycraft:sniffer_trophy_slab" },
+        "tags": ["crafting_table"],
+        "ingredients": [
+            { "item": "utilitycraft:sniffer_trophy" },
+            { "item": "minecraft:smooth_stone_slab" }
+        ],
+        "unlock": [
+            { "item": "utilitycraft:sniffer_trophy" }
+        ],
+        "result": { "item": "utilitycraft:sniffer_trophy_slab", "count": 1 }
+    }
+}

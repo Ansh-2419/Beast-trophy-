@@ -1,0 +1,91 @@
+{
+    "format_version": "1.26.0",
+    "minecraft:block": {
+        "description": {
+            "identifier": "utilitycraft:bat_trophy_slab",
+            "menu_category": {
+                "category": "items",
+                "group": "utilitycraft:itemGroup.name.passive_trophies_slab"
+            },
+            "states": {
+                "utilitycraft:powered": [false, true]
+            },
+            "traits": {
+                "minecraft:placement_direction": {
+                    "enabled_states": ["minecraft:cardinal_direction"],
+                    "y_rotation_offset": 180
+                }
+            }
+        },
+        "components": {
+            "minecraft:geometry": "geometry.utilitycraft_trophy_bat_slab",
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "utilitycraft_trophy_bat",
+                    "render_method": "alpha_test",
+                    "ambient_occlusion": false,
+                    "face_dimming": true
+                },
+                "slab_side": {
+                    "texture": "utilitycraft_trophy_slab_side",
+                    "render_method": "alpha_test",
+                    "ambient_occlusion": false,
+                    "face_dimming": true
+                },
+                "slab_top": {
+                    "texture": "utilitycraft_trophy_slab_top",
+                    "render_method": "alpha_test",
+                    "ambient_occlusion": false,
+                    "face_dimming": true
+                }
+            },
+            "minecraft:collision_box": {
+                "origin": [-8, 0, -8],
+                "size": [16, 16, 16]
+            },
+            "minecraft:selection_box": {
+                "origin": [-8, 0, -8],
+                "size": [16, 16, 16]
+            },
+            "minecraft:destructible_by_mining": { "seconds_to_destroy": 15 },
+            "minecraft:destructible_by_explosion": { "explosion_resistance": 10 },
+            "minecraft:light_dampening": 0,
+            "minecraft:redstone_consumer": { "min_power": 0 },
+            "utilitycraft:trophy": { "sound": "mob.bat.idle" }
+        },
+        "permutations": [
+            {
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'north'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [0, 0, 0]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [0, 90, 0]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'south'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [0, 180, 0]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [0, -90, 0]
+                    }
+                }
+            }
+        ]
+    }
+}

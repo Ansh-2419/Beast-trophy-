@@ -1,0 +1,53 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.utilitycraft_trophy_sulfur_cube",
+                "texture_width": 32,
+                "texture_height": 32,
+                "visible_bounds_width": 4,
+                "visible_bounds_height": 4,
+                "visible_bounds_offset": [0, 1, 0]
+            },
+            "bones": [
+                {
+                    "name": "trophy",
+                    "pivot": [0, 0, 0],
+                    "cubes": [
+                        {
+                            "origin": [-3, 0, -3],
+                            "size": [6, 6, 6],
+                            "uv": {
+                                "north": {
+                                    "uv": [0.0, 0.0],
+                                    "uv_size": [6.0, 6.0]
+                                },
+                                "east": {
+                                    "uv": [0.0, 6.0],
+                                    "uv_size": [6.0, 6.0]
+                                },
+                                "south": {
+                                    "uv": [6.0, 0.0],
+                                    "uv_size": [6.0, 6.0]
+                                },
+                                "west": {
+                                    "uv": [6.0, 6.0],
+                                    "uv_size": [6.0, 6.0]
+                                },
+                                "up": {
+                                    "uv": [0.0, 12.0],
+                                    "uv_size": [6.0, 6.0]
+                                },
+                                "down": {
+                                    "uv": [12.0, 6.0],
+                                    "uv_size": [6.0, -6.0]
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

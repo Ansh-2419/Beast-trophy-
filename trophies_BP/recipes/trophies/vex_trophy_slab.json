@@ -1,0 +1,15 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:recipe_shapeless": {
+        "description": { "identifier": "utilitycraft:vex_trophy_slab" },
+        "tags": ["crafting_table"],
+        "ingredients": [
+            { "item": "utilitycraft:vex_trophy" },
+            { "item": "minecraft:smooth_stone_slab" }
+        ],
+        "unlock": [
+            { "item": "utilitycraft:vex_trophy" }
+        ],
+        "result": { "item": "utilitycraft:vex_trophy_slab", "count": 1 }
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "format_version": 3,
+    "header": {
+        "name": "UtilityCraft Trophies Behavior",
+        "description": "Mob trophies.",
+        "uuid": "923ba71c-4db9-473d-9387-d29db2cdc449",
+        "version": "1.6.0",
+        "min_engine_version": "1.26.0"
+    },
+    "modules": [
+        { "type": "data", "uuid": "58905f9c-007a-4d5c-8b41-9abb269132a1", "version": "1.6.0" },
+        {
+            "type": "script",
+            "language": "javascript",
+            "entry": "scripts/main.js",
+            "uuid": "20e0689f-c017-46a4-ad34-ed98b9ead288",
+            "version": "1.6.0"
+        }
+    ],
+    "dependencies": [
+        { "uuid": "3e499f2b-1b90-4510-904e-8031ee53ed1c", "version": "1.6.0" },
+        { "module_name": "@minecraft/server", "version": "2.5.0" }
+    ],
+    "metadata": {
+        "authors": ["UtilityCraft"],
+        "product_type": "addon"
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "format_version": 3,
+    "header": {
+        "name": "UtilityCraft Trophies Resources",
+        "description": "Mob trophies.",
+        "uuid": "3e499f2b-1b90-4510-904e-8031ee53ed1c",
+        "version": "1.6.0",
+        "min_engine_version": "1.26.0",
+        "pack_scope": "world"
+    },
+    "modules": [
+        { "type": "resources", "uuid": "b1f4dbc3-878a-4de3-955d-c502fc410c7c", "version": "1.6.0" }
+    ],
+    "metadata": {
+        "authors": ["UtilityCraft"],
+        "product_type": "addon"
+    },
+    "dependencies": [
+        { "uuid": "923ba71c-4db9-473d-9387-d29db2cdc449", "version": "1.6.0" }
+    ]
+}

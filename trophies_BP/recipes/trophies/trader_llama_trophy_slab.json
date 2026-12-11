@@ -1,0 +1,15 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:recipe_shapeless": {
+        "description": { "identifier": "utilitycraft:trader_llama_trophy_slab" },
+        "tags": ["crafting_table"],
+        "ingredients": [
+            { "item": "utilitycraft:trader_llama_trophy" },
+            { "item": "minecraft:smooth_stone_slab" }
+        ],
+        "unlock": [
+            { "item": "utilitycraft:trader_llama_trophy" }
+        ],
+        "result": { "item": "utilitycraft:trader_llama_trophy_slab", "count": 1 }
+    }
+}

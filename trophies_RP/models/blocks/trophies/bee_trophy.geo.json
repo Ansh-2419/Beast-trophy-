@@ -1,0 +1,147 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.utilitycraft_trophy_bee",
+                "texture_width": 16,
+                "texture_height": 16,
+                "visible_bounds_width": 4,
+                "visible_bounds_height": 4,
+                "visible_bounds_offset": [0, 1, 0]
+            },
+            "bones": [
+                {
+                    "name": "trophy",
+                    "pivot": [0, 0, 0],
+                    "cubes": [
+                        {
+                            "origin": [-2.5, 4, -3],
+                            "size": [5.0, 5, 6],
+                            "uv": {
+                                "north": {
+                                    "uv": [0.0, 10.0],
+                                    "uv_size": [5.0, 5.0]
+                                },
+                                "east": {
+                                    "uv": [0.0, 0.0],
+                                    "uv_size": [6.0, 5.0]
+                                },
+                                "south": {
+                                    "uv": [11.0, 0.0],
+                                    "uv_size": [5.0, 5.0]
+                                },
+                                "west": {
+                                    "uv": [0.0, 5.0],
+                                    "uv_size": [6.0, 5.0]
+                                },
+                                "up": {
+                                    "uv": [6.0, 0.0],
+                                    "uv_size": [5.0, 6.0]
+                                },
+                                "down": {
+                                    "uv": [6.0, 12.0],
+                                    "uv_size": [5.0, -6.0]
+                                }
+                            }
+                        },
+                        {
+                            "origin": [-0.5, 5, 3],
+                            "size": [1.0, 1, 2],
+                            "uv": {
+                                "north": {
+                                    "uv": [14.0, 9.0],
+                                    "uv_size": [1.0, 1.0]
+                                },
+                                "east": {
+                                    "uv": [13.0, 5.0],
+                                    "uv_size": [2.0, 1.0]
+                                },
+                                "south": {
+                                    "uv": [14.0, 10.0],
+                                    "uv_size": [1.0, 1.0]
+                                },
+                                "west": {
+                                    "uv": [13.0, 6.0],
+                                    "uv_size": [2.0, 1.0]
+                                },
+                                "up": {
+                                    "uv": [5.0, 10.0],
+                                    "uv_size": [1.0, 2.0]
+                                },
+                                "down": {
+                                    "uv": [13.0, 9.0],
+                                    "uv_size": [1.0, -2.0]
+                                }
+                            }
+                        },
+                        {
+                            "origin": [2, 9, -1],
+                            "size": [1, 3, 2],
+                            "uv": {
+                                "north": {
+                                    "uv": [7.0, 12.0],
+                                    "uv_size": [1.0, 3.0]
+                                },
+                                "east": {
+                                    "uv": [11.0, 5.0],
+                                    "uv_size": [2.0, 3.0]
+                                },
+                                "south": {
+                                    "uv": [8.0, 12.0],
+                                    "uv_size": [1.0, 3.0]
+                                },
+                                "west": {
+                                    "uv": [11.0, 8.0],
+                                    "uv_size": [2.0, 3.0]
+                                },
+                                "up": {
+                                    "uv": [13.0, 9.0],
+                                    "uv_size": [1.0, 2.0]
+                                },
+                                "down": {
+                                    "uv": [13.0, 13.0],
+                                    "uv_size": [1.0, -2.0]
+                                }
+                            },
+                            "pivot": [2, 9, -1],
+                            "rotation": [0, 0, 45]
+                        },
+                        {
+                            "origin": [-3, 9, -1],
+                            "size": [1, 3, 2],
+                            "uv": {
+                                "north": {
+                                    "uv": [9.0, 12.0],
+                                    "uv_size": [1.0, 3.0]
+                                },
+                                "east": {
+                                    "uv": [11.0, 11.0],
+                                    "uv_size": [2.0, 3.0]
+                                },
+                                "south": {
+                                    "uv": [10.0, 12.0],
+                                    "uv_size": [1.0, 3.0]
+                                },
+                                "west": {
+                                    "uv": [5.0, 12.0],
+                                    "uv_size": [2.0, 3.0]
+                                },
+                                "up": {
+                                    "uv": [13.0, 13.0],
+                                    "uv_size": [1.0, 2.0]
+                                },
+                                "down": {
+                                    "uv": [14.0, 9.0],
+                                    "uv_size": [1.0, -2.0]
+                                }
+                            },
+                            "pivot": [-2, 9, -1],
+                            "rotation": [0, 0, -45]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

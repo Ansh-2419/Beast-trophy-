@@ -1,0 +1,15 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:recipe_shapeless": {
+        "description": { "identifier": "utilitycraft:cod_trophy_slab" },
+        "tags": ["crafting_table"],
+        "ingredients": [
+            { "item": "utilitycraft:cod_trophy" },
+            { "item": "minecraft:smooth_stone_slab" }
+        ],
+        "unlock": [
+            { "item": "utilitycraft:cod_trophy" }
+        ],
+        "result": { "item": "utilitycraft:cod_trophy_slab", "count": 1 }
+    }
+}

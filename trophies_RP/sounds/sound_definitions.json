@@ -1,0 +1,57 @@
+{
+    "format_version": "1.20.20",
+    "sound_definitions": {
+        "utilitycraft.trophy.zombie": {
+            "category": "block",
+            "sounds": [
+                "sounds/trophies/zombie",
+                "sounds/trophies/zombie2",
+                "sounds/trophies/zombie3",
+                "sounds/trophies/zombie4",
+                "sounds/trophies/zombie5",
+                "sounds/trophies/zombie6",
+                "sounds/trophies/zombie7"
+            ]
+        },
+        "utilitycraft.trophy.creeper": {
+            "category": "block",
+            "sounds": [
+                "sounds/trophies/creeper1",
+                "sounds/trophies/creeper2",
+                "sounds/trophies/creeper3",
+                "sounds/trophies/creeper4",
+                "sounds/trophies/creeper5"
+            ]
+        },
+        "utilitycraft.trophy.wither": {
+            "category": "block",
+            "sounds": [
+                "sounds/trophies/wither1",
+                "sounds/trophies/wither2",
+                "sounds/trophies/wither3",
+                "sounds/trophies/wither4",
+                "sounds/trophies/wither5"
+            ]
+        },
+        "utilitycraft.trophy.piglin": {
+            "category": "block",
+            "sounds": [
+                "sounds/trophies/piglin1",
+                "sounds/trophies/piglin2",
+                "sounds/trophies/piglin3",
+                "sounds/trophies/piglin4",
+                "sounds/trophies/piglin5"
+            ]
+        },
+        "utilitycraft.trophy.piglinzombie": {
+            "category": "block",
+            "sounds": [
+                "sounds/trophies/piglinzombi1",
+                "sounds/trophies/piglinzombi2",
+                "sounds/trophies/piglinzombi3",
+                "sounds/trophies/piglinzombi4",
+                "sounds/trophies/piglinzombi5"
+            ]
+        }
+    }
+}
